@@ -1,0 +1,302 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>CrossAppAccessTargetBuilder</title>
+<link href="../../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../../index.html" tabindex="1">
+                    Okta Mobile Kotlin SDK
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true" data-filter=":oauth2/jvmMain">jvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":oauth2/jvmMain" data-filter=":oauth2/jvmMain">
+                                <span class="checkbox--icon"></span>
+                                jvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    Okta Mobile Kotlin SDK
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageids="oauth2::com.okta.oauth2.kmp.jvm/CrossAppAccessTargetBuilder///PointingToDeclaration//543787440">
+  <div class="breadcrumbs"><a href="../../index.html">oauth2</a><span class="delimiter">/</span><a href="../index.html">com.okta.oauth2.kmp.jvm</a><span class="delimiter">/</span><span class="current">CrossAppAccessTargetBuilder</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Cross</span><wbr><span>App</span><wbr><span>Access</span><wbr><span>Target</span><wbr><span><span>Builder</span></span></h1>
+    <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+      <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain" data-active="" data-toggle=":oauth2/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/jvmMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="index.html">CrossAppAccessTargetBuilder</a></div><p class="paragraph">A Java-idiomatic builder for creating instances of <a href="../../com.okta.oauth2.kmp/-cross-app-access-target/index.html">KotlinCrossAppAccessTarget</a>.</p><p class="paragraph">This builder provides method-chaining setters and delegates to the Kotlin <code class="lang-kotlin">CrossAppAccessTarget</code> factories for the actual construction. Reach it through <a href="-companion/for-issuer.html">forIssuer</a> or <a href="-companion/for-authorization-server-id.html">forAuthorizationServerId</a> — exactly one of the two, since a target is named by exactly one identifier form.</p><div class="sample-container"><pre><code class="block lang-java" theme="idea">CrossAppAccessTarget target = CrossAppAccessTargetBuilder.forIssuer("https://resource.example.com")<br>    .setClientSecret("target-secret")<br>    .setScope(List.of("chat.read"))<br>    .build();</code></pre><span class="copy-tooltip"><div class="copy-popup-wrapper popup-to-left"><span class="copy-popup-icon"></span><span>Content copied to clipboard</span></div><span class="copy-icon"></span></span></div></div>    </div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="TYPE">
+        <h2 class="tableheader">Types</h2>
+        <div class="table"><a data-name="-1469887113%2FClasslikes%2F543787440" anchor-label="Companion" id="-1469887113%2FClasslikes%2F543787440" data-filterable-set=":oauth2/jvmMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-companion/index.html"><span><span>Companion</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1469887113%2FClasslikes%2F543787440"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain" data-active="" data-toggle=":oauth2/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/jvmMain"><div class="symbol monospace"><span class="token keyword">object </span><a href="-companion/index.html">Companion</a></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="-1985782014%2FFunctions%2F543787440" anchor-label="build" id="-1985782014%2FFunctions%2F543787440" data-filterable-set=":oauth2/jvmMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="build.html"><span><span>build</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1985782014%2FFunctions%2F543787440"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain" data-active="" data-toggle=":oauth2/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="build.html"><span class="token function">build</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../com.okta.oauth2.kmp/-cross-app-access-target/index.html">CrossAppAccessTarget</a></div><div class="brief "><p class="paragraph">Builds the <a href="../../com.okta.oauth2.kmp/-cross-app-access-target/index.html">KotlinCrossAppAccessTarget</a>. Naming a target has no failure mode, so this returns the target directly rather than an <code class="lang-kotlin">AuthFoundationResult</code>.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1415732561%2FFunctions%2F543787440" anchor-label="setAuthorizationServerId" id="-1415732561%2FFunctions%2F543787440" data-filterable-set=":oauth2/jvmMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-authorization-server-id.html"><span>set</span><wbr><span>Authorization</span><wbr><span>Server</span><wbr><span><span>Id</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1415732561%2FFunctions%2F543787440"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain" data-active="" data-toggle=":oauth2/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="set-authorization-server-id.html"><span class="token function">setAuthorizationServerId</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">authorizationServerId<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CrossAppAccessTargetBuilder</a></div><div class="brief "><p class="paragraph">Sets a custom authorization server id, combined with <a href="-companion/for-issuer.html">forIssuer</a>'s own <code class="lang-kotlin">issuer</code> origin — <code class="lang-kotlin">"$issuer/oauth2/$authorizationServerId"</code> — to name a custom authorization server on that different org. Leave unset for that org's default authorization server instead.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-871708796%2FFunctions%2F543787440" anchor-label="setClientAssertionProvider" id="-871708796%2FFunctions%2F543787440" data-filterable-set=":oauth2/jvmMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-client-assertion-provider.html"><span>set</span><wbr><span>Client</span><wbr><span>Assertion</span><wbr><span><span>Provider</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-871708796%2FFunctions%2F543787440"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain" data-active="" data-toggle=":oauth2/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="set-client-assertion-provider.html"><span class="token function">setClientAssertionProvider</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">clientAssertionProvider<span class="token operator">: </span><a href="../../../auth-foundation/com.okta.authfoundation.client/-client-assertion-provider/index.html">ClientAssertionProvider</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CrossAppAccessTargetBuilder</a></div><div class="brief "><p class="paragraph">Sets the client-assertion provider to authenticate with at the target. Mutually exclusive with <a href="set-client-secret.html">setClientSecret</a>.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1758645202%2FFunctions%2F543787440" anchor-label="setClientBuildAction" id="-1758645202%2FFunctions%2F543787440" data-filterable-set=":oauth2/jvmMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-client-build-action.html"><span>set</span><wbr><span>Client</span><wbr><span>Build</span><wbr><span><span>Action</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1758645202%2FFunctions%2F543787440"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain" data-active="" data-toggle=":oauth2/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="set-client-build-action.html"><span class="token function">setClientBuildAction</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">action<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/java/util/function/Consumer.html">Consumer</a><span class="token operator">&lt;</span><a href="../../../auth-foundation/com.okta.authfoundation.client/-o-auth2-client-builder/index.html">OAuth2ClientBuilder</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CrossAppAccessTargetBuilder</a></div><div class="brief "><p class="paragraph">Applied to the target client's <a href="../../../auth-foundation/com.okta.authfoundation.client/-o-auth2-client-builder/index.html">OAuth2ClientBuilder</a> last, after every setting above, so it wins on conflict. Use this for target-client settings this builder does not name directly.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1873410652%2FFunctions%2F543787440" anchor-label="setClientId" id="1873410652%2FFunctions%2F543787440" data-filterable-set=":oauth2/jvmMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-client-id.html"><span>set</span><wbr><span>Client</span><wbr><span><span>Id</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1873410652%2FFunctions%2F543787440"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain" data-active="" data-toggle=":oauth2/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="set-client-id.html"><span class="token function">setClientId</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">clientId<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CrossAppAccessTargetBuilder</a></div><div class="brief "><p class="paragraph">Sets the client identifier to authenticate with at the target only.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1937094863%2FFunctions%2F543787440" anchor-label="setClientSecret" id="-1937094863%2FFunctions%2F543787440" data-filterable-set=":oauth2/jvmMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-client-secret.html"><span>set</span><wbr><span>Client</span><wbr><span><span>Secret</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1937094863%2FFunctions%2F543787440"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain" data-active="" data-toggle=":oauth2/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="set-client-secret.html"><span class="token function">setClientSecret</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">clientSecret<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CrossAppAccessTargetBuilder</a></div><div class="brief "><p class="paragraph">Sets the client secret to authenticate with at the target. Mutually exclusive with <a href="set-client-assertion-provider.html">setClientAssertionProvider</a>.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1648210773%2FFunctions%2F543787440" anchor-label="setEndpointOverrides" id="-1648210773%2FFunctions%2F543787440" data-filterable-set=":oauth2/jvmMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-endpoint-overrides.html"><span>set</span><wbr><span>Endpoint</span><wbr><span><span>Overrides</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1648210773%2FFunctions%2F543787440"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain" data-active="" data-toggle=":oauth2/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="set-endpoint-overrides.html"><span class="token function">setEndpointOverrides</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">endpointOverrides<span class="token operator">: </span><a href="../../../auth-foundation/com.okta.authfoundation.client/-o-auth2-endpoint-overrides/index.html">OAuth2EndpointOverrides</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CrossAppAccessTargetBuilder</a></div><div class="brief "><p class="paragraph">Sets explicit endpoint overrides for the target, taking precedence over discovered values.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1637872164%2FFunctions%2F543787440" anchor-label="setResource" id="1637872164%2FFunctions%2F543787440" data-filterable-set=":oauth2/jvmMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-resource.html"><span>set</span><wbr><span><span>Resource</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1637872164%2FFunctions%2F543787440"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain" data-active="" data-toggle=":oauth2/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="set-resource.html"><span class="token function">setResource</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">resource<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CrossAppAccessTargetBuilder</a></div><div class="brief "><p class="paragraph">Sets the RFC 8707 resource indicator to send with the first step.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="595071970%2FFunctions%2F543787440" anchor-label="setScope" id="595071970%2FFunctions%2F543787440" data-filterable-set=":oauth2/jvmMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-scope.html"><span>set</span><wbr><span><span>Scope</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="595071970%2FFunctions%2F543787440"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/jvmMain" data-filterable-set=":oauth2/jvmMain" data-active="" data-toggle=":oauth2/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="set-scope.html"><span class="token function">setScope</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">scope<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">CrossAppAccessTargetBuilder</a></div><div class="brief "><p class="paragraph">Sets the scopes requested at the target.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

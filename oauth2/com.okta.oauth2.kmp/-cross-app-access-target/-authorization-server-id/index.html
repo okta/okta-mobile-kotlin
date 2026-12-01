@@ -1,0 +1,285 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>AuthorizationServerId</title>
+<link href="../../../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../../../styles/style.css" rel="Stylesheet">
+<link href="../../../../styles/main.css" rel="Stylesheet">
+<link href="../../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../../../index.html" tabindex="1">
+                    Okta Mobile Kotlin SDK
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true" data-filter=":oauth2/commonMain">common</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":oauth2/commonMain" data-filter=":oauth2/commonMain">
+                                <span class="checkbox--icon"></span>
+                                common
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    Okta Mobile Kotlin SDK
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageids="oauth2::com.okta.oauth2.kmp/CrossAppAccessTarget.AuthorizationServerId///PointingToDeclaration//1844834752">
+  <div class="breadcrumbs"><a href="../../../index.html">oauth2</a><span class="delimiter">/</span><a href="../../index.html">com.okta.oauth2.kmp</a><span class="delimiter">/</span><a href="../index.html">CrossAppAccessTarget</a><span class="delimiter">/</span><span class="current">AuthorizationServerId</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Authorization</span><wbr><span>Server</span><wbr><span><span>Id</span></span></h1>
+    <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+      <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain" data-active="" data-toggle=":oauth2/commonMain">common</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/commonMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="index.html">AuthorizationServerId</a> : <a href="../index.html">CrossAppAccessTarget</a></div><p class="paragraph">A target named by an Okta custom authorization server identifier, resolved against the <strong>primary</strong> client's org — its scheme, host, and non-default port, plus <code class="lang-kotlin">/oauth2/&lt;id&gt;</code>.</p></div>    </div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="PROPERTY">
+        <h2 class="tableheader">Properties</h2>
+        <div class="table"><a data-name="2123153434%2FProperties%2F1844834752" anchor-label="authorizationServerId" id="2123153434%2FProperties%2F1844834752" data-filterable-set=":oauth2/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="authorization-server-id.html"><span>authorization</span><wbr><span>Server</span><wbr><span><span>Id</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2123153434%2FProperties%2F1844834752"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain" data-active="" data-toggle=":oauth2/commonMain">common</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="authorization-server-id.html">authorizationServerId</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">The custom authorization server identifier, e.g. <code class="lang-kotlin">"default"</code> or a custom AS id.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1789642487%2FProperties%2F1844834752" anchor-label="clientAssertionProvider" id="-1789642487%2FProperties%2F1844834752" data-filterable-set=":oauth2/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="client-assertion-provider.html"><span>client</span><wbr><span>Assertion</span><wbr><span><span>Provider</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1789642487%2FProperties%2F1844834752"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain" data-active="" data-toggle=":oauth2/commonMain">common</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="client-assertion-provider.html">clientAssertionProvider</a><span class="token operator">: </span>ERROR CLASS: Symbol not found for ClientAssertionProvider?<span class="token operator">?</span></div><div class="brief "><p class="paragraph">The client-assertion provider to authenticate with at this target, mutually exclusive with <a href="../../../../oauth2/com.okta.oauth2.kmp/-cross-app-access-target/-authorization-server-id/--root--.html">clientSecret</a>.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-564615624%2FProperties%2F1844834752" anchor-label="clientBuildAction" id="-564615624%2FProperties%2F1844834752" data-filterable-set=":oauth2/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="client-build-action.html"><span>client</span><wbr><span>Build</span><wbr><span><span>Action</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-564615624%2FProperties%2F1844834752"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain" data-active="" data-toggle=":oauth2/commonMain">common</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="client-build-action.html">clientBuildAction</a><span class="token operator">: </span>ERROR CLASS: Symbol not found for OAuth2ClientBuilder<span class="token punctuation">.</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Applied to the target client's builder last, after every setting above.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-857599005%2FProperties%2F1844834752" anchor-label="clientId" id="-857599005%2FProperties%2F1844834752" data-filterable-set=":oauth2/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="client-id.html"><span>client</span><wbr><span><span>Id</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-857599005%2FProperties%2F1844834752"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain" data-active="" data-toggle=":oauth2/commonMain">common</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="client-id.html">clientId</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The client identifier to authenticate with at this target, or <code class="lang-kotlin">null</code> to use the primary's.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-529138834%2FProperties%2F1844834752" anchor-label="clientSecret" id="-529138834%2FProperties%2F1844834752" data-filterable-set=":oauth2/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="client-secret.html"><span>client</span><wbr><span><span>Secret</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-529138834%2FProperties%2F1844834752"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain" data-active="" data-toggle=":oauth2/commonMain">common</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="client-secret.html">clientSecret</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The client secret to authenticate with at this target, mutually exclusive with <a href="../../../../oauth2/com.okta.oauth2.kmp/-cross-app-access-target/-authorization-server-id/--root--.html">clientAssertionProvider</a>.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1399203393%2FProperties%2F1844834752" anchor-label="endpointOverrides" id="-1399203393%2FProperties%2F1844834752" data-filterable-set=":oauth2/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="endpoint-overrides.html"><span>endpoint</span><wbr><span><span>Overrides</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1399203393%2FProperties%2F1844834752"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain" data-active="" data-toggle=":oauth2/commonMain">common</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="endpoint-overrides.html">endpointOverrides</a><span class="token operator">: </span>ERROR CLASS: Symbol not found for OAuth2EndpointOverrides?<span class="token operator">?</span></div><div class="brief "><p class="paragraph">Explicit endpoint overrides for this target, taking precedence over discovered values.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1588401947%2FProperties%2F1844834752" anchor-label="resource" id="1588401947%2FProperties%2F1844834752" data-filterable-set=":oauth2/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="resource.html"><span><span>resource</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1588401947%2FProperties%2F1844834752"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain" data-active="" data-toggle=":oauth2/commonMain">common</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/commonMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">val </span><a href="resource.html">resource</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">RFC 8707 resource indicator to send with the first step, or <code class="lang-kotlin">null</code> to omit it.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="738639805%2FProperties%2F1844834752" anchor-label="scope" id="738639805%2FProperties%2F1844834752" data-filterable-set=":oauth2/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="scope.html"><span><span>scope</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="738639805%2FProperties%2F1844834752"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain" data-active="" data-toggle=":oauth2/commonMain">common</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/commonMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">val </span><a href="scope.html">scope</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">&gt;</span><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Scopes requested at this target, or <code class="lang-kotlin">null</code> to rely on a per-call value.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="-1721053571%2FFunctions%2F1844834752" anchor-label="toString" id="-1721053571%2FFunctions%2F1844834752" data-filterable-set=":oauth2/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="to-string.html"><span>to</span><wbr><span><span>String</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1721053571%2FFunctions%2F1844834752"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":oauth2/commonMain" data-filterable-set=":oauth2/commonMain" data-active="" data-toggle=":oauth2/commonMain">common</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":oauth2/commonMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">fun </span><a href="to-string.html"><span class="token function">toString</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A human-readable, credential-free description of this target. Declared <code class="lang-kotlin">abstract</code> rather than inherited, so a future fourth form cannot silently pick up a default implementation that discloses a credential.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
