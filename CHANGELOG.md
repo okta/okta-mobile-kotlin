@@ -1,6 +1,8 @@
 # Changelog
 
-## web-authentication-ui Unreleased
+## web-authentication-ui 3.2.0 - 2026-12-01
+
+[Commits](https://github.com/okta/okta-mobile-kotlin/compare/web-authentication-ui@3.1.1...web-authentication-ui@3.2.0)
 
 #### Added
 
@@ -25,14 +27,18 @@
   provided `Context` isn't already an `Activity`, preserving existing behavior for `Activity`
   contexts.
 
-## oauth2 Unreleased
+## oauth2 3.3.0 - 2026-12-01
+
+[Commits](https://github.com/okta/okta-mobile-kotlin/compare/oauth2@3.2.0...oauth2@3.3.0)
 
 #### Added
 
 - `AuthorizationCodeFlowContext.toJson()` / `fromJson()` to persist and restore an in-progress
   authorization code flow. The JSON contains the PKCE `code_verifier`; store it privately.
 
-## auth-foundation Unreleased
+## auth-foundation 3.2.1 - 2026-12-01
+
+[Commits](https://github.com/okta/okta-mobile-kotlin/compare/auth-foundation@3.2.0...auth-foundation@3.2.1)
 
 #### Fixed
 
