@@ -2,7 +2,7 @@ import org.gradle.api.JavaVersion
 import org.gradle.api.Project
 import java.util.Properties
 
-const val BOM_VERSION = "3.2.1"
+const val BOM_VERSION = "3.2.2"
 const val AUTH_FOUNDATION_VERSION = "3.2.1"
 const val OAUTH2_VERSION = "3.3.0"
 const val WEB_AUTHENTICATION_UI_VERSION = "3.2.0"
