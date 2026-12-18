@@ -1,5 +1,22 @@
 # Changelog
 
+## [3.2.0] 2026-12-18
+
+[Commits](https://github.com/okta/okta-mobile-kotlin/compare/okta-idx-kotlin@3.1.1...okta-idx-kotlin@3.2.0)
+
+### Added
+
+- `IdxAuthenticator.methodDetails` lists each method with its server-reported
+  `phishingResistantCapable` flag (Okta Identity Engine 2026.51.0+). The flag is `null` when the server doesn't send it,
+  so treat `null` as unknown rather than `false`.
+
+### Fixed
+
+- IDX responses failed to decode, so `InteractionCodeFlow.resume()` returned an error, when an
+  authenticator's `methods` entry contained a non-string value such as the boolean `phishingResistantCapable`
+  introduced in Okta Identity Engine 2026.51.0
+  ([#466](https://github.com/okta/okta-mobile-kotlin/issues/466)). Unknown `methods` attributes are now ignored.
+
 ## [3.1.1] 2026-06-12
 
 [Commits](https://github.com/okta/okta-mobile-kotlin/commit/4b13d30c09df3481128b1e23a9351c9d6884d078)
