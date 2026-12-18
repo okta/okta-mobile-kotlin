@@ -31,6 +31,7 @@ import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.booleanOrNull
 
 internal fun Response.toIdxAuthenticatorPathPairs(json: Json): List<AuthenticatorPathPair> {
     val result = mutableListOf<AuthenticatorPathPair>()
@@ -90,7 +91,8 @@ internal fun Authenticator.toIdxAuthenticator(
         state = state,
         methods = methods.asIdxAuthenticatorMethods(),
         methodNames = methods.asMethodNames(),
-        capabilities = IdxCapabilityCollection(capabilities)
+        capabilities = IdxCapabilityCollection(capabilities),
+        methodDetails = methods.asMethodDetails()
     )
 }
 
@@ -107,11 +109,11 @@ private fun String.asIdxAuthenticatorType(): IdxAuthenticator.Kind =
         else -> IdxAuthenticator.Kind.UNKNOWN
     }
 
-private fun List<Map<String, String>>?.asIdxAuthenticatorMethods(): List<IdxAuthenticator.Method>? {
+private fun List<Map<String, JsonElement>>?.asIdxAuthenticatorMethods(): List<IdxAuthenticator.Method>? {
     if (this == null) return null
     val result = mutableListOf<IdxAuthenticator.Method>()
     for (map in this) {
-        val type = map["type"]
+        val type = (map["type"] as? JsonPrimitive)?.takeIf { it.isString }?.content
         if (type != null) {
             result += type.asIdxAuthenticatorMethod()
         }
@@ -134,11 +136,23 @@ private fun String.asIdxAuthenticatorMethod(): IdxAuthenticator.Method =
         else -> IdxAuthenticator.Method.UNKNOWN
     }
 
-private fun List<Map<String, String>>?.asMethodNames(): List<String>? {
+private fun List<Map<String, JsonElement>>?.asMethodDetails(): List<IdxAuthenticator.MethodDetails>? {
+    if (this == null) return null
+    return mapNotNull { map ->
+        val type = (map["type"] as? JsonPrimitive)?.takeIf { it.isString }?.content ?: return@mapNotNull null
+        IdxAuthenticator.MethodDetails(
+            method = type.asIdxAuthenticatorMethod(),
+            name = type,
+            phishingResistantCapable = (map["phishingResistantCapable"] as? JsonPrimitive)?.booleanOrNull
+        )
+    }
+}
+
+private fun List<Map<String, JsonElement>>?.asMethodNames(): List<String>? {
     if (this == null) return null
     val result = mutableListOf<String>()
     for (map in this) {
-        val type = map["type"]
+        val type = (map["type"] as? JsonPrimitive)?.takeIf { it.isString }?.content
         if (type != null) {
             result += type
         }

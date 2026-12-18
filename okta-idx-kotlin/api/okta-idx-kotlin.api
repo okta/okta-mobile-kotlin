@@ -59,6 +59,7 @@ public final class com/okta/idx/kotlin/dto/IdxAuthenticator {
 	public final fun getDisplayName ()Ljava/lang/String;
 	public final fun getId ()Ljava/lang/String;
 	public final fun getKey ()Ljava/lang/String;
+	public final fun getMethodDetails ()Ljava/util/List;
 	public final fun getMethodNames ()Ljava/util/List;
 	public final fun getMethods ()Ljava/util/List;
 	public final fun getState ()Lcom/okta/idx/kotlin/dto/IdxAuthenticator$State;
@@ -98,6 +99,12 @@ public final class com/okta/idx/kotlin/dto/IdxAuthenticator$Method : java/lang/E
 	public static fun getEntries ()Lkotlin/enums/EnumEntries;
 	public static fun valueOf (Ljava/lang/String;)Lcom/okta/idx/kotlin/dto/IdxAuthenticator$Method;
 	public static fun values ()[Lcom/okta/idx/kotlin/dto/IdxAuthenticator$Method;
+}
+
+public final class com/okta/idx/kotlin/dto/IdxAuthenticator$MethodDetails {
+	public final fun getMethod ()Lcom/okta/idx/kotlin/dto/IdxAuthenticator$Method;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getPhishingResistantCapable ()Ljava/lang/Boolean;
 }
 
 public final class com/okta/idx/kotlin/dto/IdxAuthenticator$State : java/lang/Enum {

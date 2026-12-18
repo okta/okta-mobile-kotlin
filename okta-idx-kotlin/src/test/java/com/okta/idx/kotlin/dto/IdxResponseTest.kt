@@ -105,6 +105,25 @@ class IdxResponseTest {
     }
 
     @Test
+    fun authenticatorMethods_BooleanMethodAttributeIsIgnored() {
+        val idxResponse = getIdxResponse("enroll_password.json")
+
+        val authenticator = idxResponse.authenticators.current!!
+        assertThat(authenticator.methods).containsExactly(IdxAuthenticator.Method.PASSWORD)
+        assertThat(authenticator.methodNames).containsExactly("password")
+    }
+
+    @Test
+    fun methodDetails_PhishingResistantCapableIsExposed() {
+        val details = getIdxResponse("enroll_password.json").authenticators.current!!.methodDetails!!
+
+        assertThat(details).hasSize(1)
+        assertThat(details[0].method).isEqualTo(IdxAuthenticator.Method.PASSWORD)
+        assertThat(details[0].name).isEqualTo("password")
+        assertThat(details[0].phishingResistantCapable).isFalse()
+    }
+
+    @Test
     fun testTotp() {
         val idxResponse = getIdxResponse("totp.json")
 
