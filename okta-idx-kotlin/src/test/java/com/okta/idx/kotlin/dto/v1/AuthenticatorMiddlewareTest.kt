@@ -306,4 +306,43 @@ class AuthenticatorMiddlewareTest {
         val capability = authenticator.capabilities.get<IdxWebAuthnAuthenticationCapability>()
         assertThat(capability).isNull()
     }
+
+    private fun methodDetailsFor(methodsJson: String): List<IdxAuthenticator.MethodDetails> {
+        val authenticator =
+            json.decodeFromString<Authenticator>("""{"type":"app","methods":$methodsJson}""")
+        return authenticator.toIdxAuthenticator(json, IdxAuthenticator.State.NORMAL).methodDetails!!
+    }
+
+    @Test
+    fun methodDetails_PhishingResistantCapableTrueAndFalse_AreMappedPerMethod() {
+        val details =
+            methodDetailsFor(
+                """[{"type":"signedNonce","phishingResistantCapable":true},{"type":"push","phishingResistantCapable":false}]"""
+            )
+
+        assertThat(details.map { it.method }).containsExactly(IdxAuthenticator.Method.SIGNED_NONCE, IdxAuthenticator.Method.PUSH).inOrder()
+        assertThat(details.map { it.phishingResistantCapable }).containsExactly(true, false).inOrder()
+    }
+
+    @Test
+    fun methodDetails_PhishingResistantCapableAbsent_IsNull() {
+        val details = methodDetailsFor("""[{"type":"totp"}]""")
+
+        assertThat(details.single().phishingResistantCapable).isNull()
+    }
+
+    @Test
+    fun methodDetails_PhishingResistantCapableNotABoolean_IsNullAndDoesNotThrow() {
+        val details = methodDetailsFor("""[{"type":"totp","phishingResistantCapable":"maybe"},{"type":"push","phishingResistantCapable":null}]""")
+
+        assertThat(details.map { it.phishingResistantCapable }).containsExactly(null, null)
+    }
+
+    @Test
+    fun methodDetails_UnknownMethodType_KeepsServerName() {
+        val details = methodDetailsFor("""[{"type":"brand_new","phishingResistantCapable":true}]""")
+
+        assertThat(details.single().method).isEqualTo(IdxAuthenticator.Method.UNKNOWN)
+        assertThat(details.single().name).isEqualTo("brand_new")
+    }
 }

@@ -67,7 +67,31 @@ class IdxAuthenticator internal constructor(
     val methodNames: List<String>?,
     /** The [IdxCapabilityCollection] associated with this authenticator. */
     val capabilities: IdxCapabilityCollection<Capability>,
+    /**
+     * Per-method details, in the same order as [methods] and [methodNames].
+     *
+     * `null` when the server did not send any methods for this authenticator.
+     */
+    val methodDetails: List<MethodDetails>? = null,
 ) {
+    /**
+     * Describes one method an authenticator can perform.
+     */
+    class MethodDetails internal constructor(
+        /** The method type, or [Method.UNKNOWN] if it isn't represented by [Method]. */
+        val method: Method,
+        /** The method type as sent by the server. */
+        val name: String,
+        /**
+         * Whether the server reports this method as phishing-resistant capable.
+         *
+         * `null` means the server did not say, which is the case for orgs running Okta Identity Engine
+         * older than 2026.51.0. Treat `null` as unknown rather than `false`. This is a capability hint from
+         * the server, not proof that a given sign-in was phishing-resistant.
+         */
+        val phishingResistantCapable: Boolean?,
+    )
+
     /**
      * Marker interface for [IdxAuthenticator] capabilities.
      *
